@@ -13,23 +13,23 @@
     "seo-check": "bash scripts/seo-crawl.sh"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.2",
-    "@astrojs/vercel": "^10.0.3",
-    "@contentful/rich-text-html-renderer": "^17.1.6",
-    "@tailwindcss/vite": "^4.2.2",
-    "astro": "^6.1.2",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/vercel": "^12.0.0",
+    "@contentful/rich-text-html-renderer": "^17.2.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
     "astro-seo": "^0.8.4",
-    "contentful": "^11.12.0",
-    "tailwindcss": "^4.2.2"
+    "contentful": "^11.12.10",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@astrojs/react": "^4.3.0",
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "contentful-management": "^12.3.1",
-    "daisyui": "^5.5.19",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "@astrojs/react": "^7.1.9",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "contentful-management": "^12.21.1",
+    "daisyui": "^5.8.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
@@ -37,10 +37,10 @@
       "sharp"
     ],
     "overrides": {
-      "vite": "^7.3.2",
       "lodash": "^4.18.0",
       "path-to-regexp": "^6.3.0",
-      "axios": "^1.15.2"
+      "axios": "^1.15.2",
+      "tar": "^8.0.2"
     }
   }
 }
