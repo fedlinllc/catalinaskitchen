@@ -6,9 +6,16 @@
   "git": {
     "deploymentEnabled": {
       "main": true,
-      "preview": true
+      "production": true
     }
   },
+  "redirects": [
+    {
+      "source": "/blog/:slug",
+      "destination": "/recipes/:slug",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/version.json",
