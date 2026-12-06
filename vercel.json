@@ -8,5 +8,16 @@
       "main": true,
       "preview": true
     }
-  }
+  },
+  "headers": [
+    {
+      "source": "/version.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
 }

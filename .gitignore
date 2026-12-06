@@ -25,3 +25,6 @@ Thumbs.db
 # Scraped content (large; committed separately or via Git LFS if needed)
 scraped/
 .vercel
+
+# Generated at build time (scripts/write-version.mjs)
+public/version.json
